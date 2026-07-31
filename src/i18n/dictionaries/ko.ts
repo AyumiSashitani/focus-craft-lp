@@ -99,12 +99,8 @@ const ko: Dict = {
     ],
   },
   cta: {
-    title: ["App Store에서 ", { honey: "만나보세요." }],
-    body: [
-      "지금 다운로드하고 파트너와 집중을 시작하세요. ",
-      { br: "desktop" },
-      "Google Play 버전도 준비 중입니다.",
-    ],
+    title: ["App Store와 Google Play에서 ", { honey: "만나보세요." }],
+    body: ["지금 다운로드하고 파트너와 집중을 시작하세요."],
   },
   footer: {
     privacy: "개인정보 처리방침",
@@ -112,7 +108,6 @@ const ko: Dict = {
     contact: "문의하기",
   },
   iconAlt: "Focus Craft",
-  comingSoon: "준비 중",
 };
 
 export default ko;

@@ -114,12 +114,8 @@ const en: Dict = {
     ],
   },
   cta: {
-    title: ["Now on ", { honey: "the App Store." }],
-    body: [
-      "Download it today and start focusing with your companion. ",
-      { br: "desktop" },
-      "The Google Play version is on its way, too.",
-    ],
+    title: ["Now on ", { honey: "the App Store and Google Play." }],
+    body: ["Download it today and start focusing with your companion."],
   },
   footer: {
     privacy: "Privacy Policy",
@@ -127,7 +123,6 @@ const en: Dict = {
     contact: "Contact",
   },
   iconAlt: "Focus Craft",
-  comingSoon: "Coming soon",
 };
 
 export default en;
