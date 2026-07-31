@@ -199,6 +199,8 @@ function Showcase({
 /* ---------------- ストアボタン（文字グリフ回避でロゴはインライン SVG） ---------------- */
 // 国コード無しの汎用リンク。閲覧者の地域のストアへ自動で振り分けられる。
 const APP_STORE_URL = "https://apps.apple.com/app/id6785937405";
+const GOOGLE_PLAY_URL =
+  "https://play.google.com/store/apps/details?id=com.sashiiidev.focus_quest";
 
 function AppStoreButton() {
   return (
@@ -217,33 +219,20 @@ function AppStoreButton() {
   );
 }
 
-// Google Play は未リリース。押下不可であることを「準備中」バッジで明示する。
-function GooglePlaySoon({ label }: { label: string }) {
+function GooglePlayButton() {
   return (
-    <div
-      role="button"
-      aria-disabled="true"
-      title={label}
-      className="paper relative flex items-center gap-2.5 px-5 py-3 rounded-2xl text-sm font-bold cursor-not-allowed select-none"
-      style={{ opacity: 0.55 }}
+    <a
+      href={GOOGLE_PLAY_URL}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Get it on Google Play"
+      className="paper flex items-center gap-2.5 px-5 py-3 rounded-2xl text-sm font-bold transition-transform hover:-translate-y-0.5"
     >
-      {/* 準備中バッジ（コーナー） */}
-      <span
-        className="absolute -top-2.5 -right-2 px-2 py-0.5 rounded-full text-[10px] font-bold leading-none whitespace-nowrap"
-        style={{
-          background: "#2A2540",
-          color: "#B9A9E8",
-          border: "1px solid rgba(185,169,232,0.35)",
-          boxShadow: "0 4px 10px -4px rgba(0,0,0,0.6)",
-        }}
-      >
-        {label}
-      </span>
       <svg viewBox="0 0 24 24" aria-hidden className="w-4 h-4" fill="#F1ECFB">
         <path d="M3.6 2.4c-.36.19-.6.57-.6 1.05v17.1c0 .48.24.86.6 1.05l9.9-9.6-9.9-9.6Zm11.1 8.44L5.85 2.26l11.03 6.35-2.18 2.23Zm3.94-.9 2.6 1.5c.5.29.5.83 0 1.12l-2.6 1.5-2.42-2.06 2.42-2.06Zm-1.76 5.4L5.85 21.74l8.85-8.58 2.18 2.18Z" />
       </svg>
       <span style={{ color: "#F1ECFB" }}>Google Play</span>
-    </div>
+    </a>
   );
 }
 
@@ -367,7 +356,7 @@ export default function Landing({ dict, locale }: { dict: Dict; locale: Locale }
 
         <div data-reveal className="flex gap-3 flex-wrap justify-center">
           <AppStoreButton />
-          <GooglePlaySoon label={dict.comingSoon} />
+          <GooglePlayButton />
         </div>
       </section>
 
@@ -545,7 +534,7 @@ export default function Landing({ dict, locale }: { dict: Dict; locale: Locale }
             </p>
             <div className="flex gap-3 flex-wrap justify-center">
               <AppStoreButton />
-              <GooglePlaySoon label={dict.comingSoon} />
+              <GooglePlayButton />
             </div>
           </div>
         </div>

@@ -102,12 +102,8 @@ const ja: Dict = {
     ],
   },
   cta: {
-    title: ["App Store で", { honey: "配信中。" }],
-    body: [
-      "いますぐダウンロードして、相棒との集中をはじめよう。",
-      { br: "desktop" },
-      "Google Play 版も、もう少しお待ちください。",
-    ],
+    title: ["App Store と Google Play で", { honey: "配信中。" }],
+    body: ["いますぐダウンロードして、相棒との集中をはじめよう。"],
   },
   footer: {
     privacy: "プライバシーポリシー",
@@ -115,7 +111,6 @@ const ja: Dict = {
     contact: "お問い合わせ",
   },
   iconAlt: "Focus Craft",
-  comingSoon: "準備中",
 };
 
 export default ja;

@@ -97,12 +97,8 @@ const zh: Dict = {
     ],
   },
   cta: {
-    title: ["已在 App Store ", { honey: "上线。" }],
-    body: [
-      "现在就下载，和伙伴一起开始专注。",
-      { br: "desktop" },
-      "Google Play 版本也在准备中。",
-    ],
+    title: ["已在 App Store 和 Google Play ", { honey: "上线。" }],
+    body: ["现在就下载，和伙伴一起开始专注。"],
   },
   footer: {
     privacy: "隐私政策",
@@ -110,7 +106,6 @@ const zh: Dict = {
     contact: "联系我们",
   },
   iconAlt: "Focus Craft",
-  comingSoon: "即将上线",
 };
 
 export default zh;
