@@ -9,13 +9,13 @@ export type GoChannel = (typeof goChannels)[number];
 const APP_STORE_ID = "6785937405";
 const ANDROID_PACKAGE_ID = "com.sashiiidev.focus_quest";
 
-// App Store Connect → App Analytics → キャンペーンリンク生成で取得して埋める。
-// 未取得の間は空文字のままにし、pt/ct を付けない素の URL にフォールバックする
+// App Store Connect → App Analytics → キャンペーンリンク生成で取得（2026-08-22 取得済み）。
+// 空文字の場合は pt/ct を付けない素の URL にフォールバックする
 // （実際には計測できていないのに計測できているように見せる嘘のパラメータを付けない）。
-export const APPLE_PT = "";
+export const APPLE_PT = "122217828";
 
 export function buildAppStoreUrl(channel: GoChannel): string {
-  const base = `https://apps.apple.com/jp/app/id${APP_STORE_ID}`;
+  const base = `https://apps.apple.com/app/apple-store/id${APP_STORE_ID}`;
   if (!APPLE_PT) return base;
   const params = new URLSearchParams({ pt: APPLE_PT, ct: channel, mt: "8" });
   return `${base}?${params.toString()}`;
