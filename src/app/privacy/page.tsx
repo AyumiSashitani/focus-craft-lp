@@ -15,7 +15,7 @@ export default function PrivacyPage() {
       </Link>
 
       <h1 className="text-3xl font-bold mb-2">プライバシーポリシー</h1>
-      <p className="text-sm mb-10" style={{ color: "#8B8BA7" }}>最終更新日：2026年7月21日</p>
+      <p className="text-sm mb-10" style={{ color: "#8B8BA7" }}>最終更新日：2026年11月28日</p>
 
       <div className="flex flex-col gap-8 text-sm leading-relaxed" style={{ color: "#c8c8d8" }}>
         <Section title="1. はじめに">
@@ -51,11 +51,15 @@ export default function PrivacyPage() {
               <strong className="text-white">お名前・メールアドレスは取得しません</strong>。
             </li>
             <li>
-              <strong className="text-white">AI相棒とのチャット内容</strong>
-              ：アプリ内の「相棒とおしゃべり」機能をご利用の場合、会話内容は応答を
-              生成するために外部の生成AIサービス（OpenRouter）へ送信されます。
+              <strong className="text-white">AI相棒の生成内容</strong>
+              ：アプリ内の「相棒とおしゃべり」、集中完了時のひとこと、週1通の手紙は、
+              外部の生成AIサービス（OpenRouter）を使って応答や文面を生成することがあります。
+              送信されるのは、会話の本文、相棒の「記憶」の要約、集中セッションの統計の概要です。
               会話の一部は相棒の「記憶」として要約され、アカウントに紐づけて
               Firebase Firestore に保存されます。
+              これらの送信は、アプリ内で同意した場合にのみ行われます。
+              同意は「設定」の「AI相棒の外部送信」からいつでも取り消せます。
+              同意しない場合、文面はアプリ内の定型文に切り替わり、外部へは何も送りません。
             </li>
           </ul>
         </Section>
@@ -99,7 +103,9 @@ export default function PrivacyPage() {
             </li>
             <li>
               <strong className="text-white">OpenRouter</strong>
-              ：AI相棒とのチャット機能で、応答を生成するために会話内容を送信します。
+              ：AI相棒とのおしゃべり、集中完了時のひとこと、週1通の手紙の応答・文面を
+              生成するために、会話の本文・記憶の要約・セッション統計の概要を送信します
+              （アプリ内の同意がある場合のみ）。
               データは OpenRouter のプライバシーポリシーに基づき処理されます。
               <a href="https://openrouter.ai/privacy"
                 className="ml-1 underline" style={{ color: "#9B8FFF" }}
